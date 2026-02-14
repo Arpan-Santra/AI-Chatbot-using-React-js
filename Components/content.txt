@@ -1,0 +1,14 @@
+// AIzaSyDFbU2eMW9nCqcsHfnfRLW-dfviDgMLPl4
+//https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=AIzaSyDFbU2eMW9nCqcsHfnfRLW-dfviDgMLPl4
+function Chatbot() 
+
+
+
+  "contents": [
+      {
+        "parts": [
+          {
+            "text": "Explain how AI works in a few words"
+          }
+        ]
+    }]
